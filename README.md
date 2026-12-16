@@ -1,3 +1,3 @@
-# ACTS Church Planting Residency · application
+# ACTS Residencies · application
 
-Public pages of the entry pre-assessment (Portuguese, English `en/`, Spanish `es/`).
+Public pages of the entry pre-assessments: Church Planting (root) and Church Revitalization (`revitalizacao/`), each in Portuguese, English `en/` and Spanish `es/`.
