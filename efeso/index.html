@@ -86,6 +86,41 @@ table.nums td.val{font:700 20px var(--ft);color:var(--tinta);white-space:nowrap}
 .linkbtn{background:none;border:0;color:var(--ard);text-decoration:underline;cursor:pointer;font-size:13.5px;padding:0}
 @media (max-width:760px){h1{font-size:34px}.hero h1{font-size:40px}.go,.how,.two,.big3,.tl,.six,.isnot,.acts4,.stats,.tracks,.facts,.opts,.grid2,.lvx{grid-template-columns:1fr}.tally{grid-template-columns:repeat(5,1fr);gap:4px}.tally .ctr{flex-direction:column;gap:2px}.tally .ctr button{width:30px;height:30px}.meet .stage{padding:18px}.meet h2{font-size:32px}.qs p{font-size:22px}.hero img{width:52px}}
 @media print{.langs,.topbar .btn,.ctl,.noprint,.share{display:none!important}body{background:#fff;font-size:12pt}.card,.mlevel{break-inside:avoid}.hero{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+/* PADRAO LIMPO (17/dez/2026, pedido do Alex): o mesmo padrão dos relatórios: fundo branco, linhas finas, Outfit Light, um destaque sólido */
+:root{--v:#C2410C;--vv:#C2410C;--vn:#C2410C;--graf:#4A4340;--ard:#756B66;--linha:#E7E1D8;--nevoa:#E7E1D8;--rosa:#fff;--rosap:#fff;--creme:#fff;--papel:#fff;--ambar:#C2410C;--lq:#C2410C;--lt:#C2410C;--grad:#C2410C;--capa:none}
+body{font:400 16px/1.6 var(--fb);color:var(--graf);background:#fff}
+h1,h2{color:var(--tinta);font-weight:300;letter-spacing:-.005em}h1{font-size:42px}h2{font-size:30px}h3{font:600 16px/1.4 var(--fb);color:var(--tinta)}
+.kick{display:flex;align-items:center;gap:12px;font:600 10.5px/1.4 var(--fb);letter-spacing:.2em;color:var(--v)}.kick:before{content:"";flex:none;width:28px;height:1px;background:var(--v)}
+.lead{font-size:17px}.bar{height:1px;background:var(--tinta)}
+.langs{gap:0}.langs a{border:0;background:none;padding:0;border-radius:0;font:400 13px var(--fb);color:var(--ard)}.langs a+a:before{content:"\00b7";margin:0 8px;color:var(--ard)}.langs a[aria-current="true"]{background:none;color:var(--tinta);font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--v)}
+.btn{font:600 15px var(--fb);border-radius:99px;padding:12px 24px}.btn.sm{border-radius:99px}
+.btn.ghost{background:none;border:0;padding:12px 6px;color:var(--v);text-decoration:underline;text-underline-offset:4px;font-weight:500}.btn.ghost.sm{padding:8px 6px}
+.card,.how div,.big3 div,.tl div,.six div,.lv>div,.tally>div,.sig,.acts4>div,.letter,.stats div,.steps3>div,.ob,.mlevel,.isnot>div,.isnot .is,.isnot .not,.facts div,.read,.avoid,.share,.concl,.lvx div{background:none;border:0;border-top:1px solid var(--linha);border-radius:0;padding-left:0;padding-right:0;box-shadow:none}
+.hero{background:none;color:var(--tinta);border-radius:0;padding:0 0 26px;border-bottom:1px solid var(--linha);overflow:visible}
+.hero h1{color:var(--tinta);font-size:clamp(34px,6vw,52px);margin:14px 0 8px}.hero .kick{color:var(--v)}.hero .sub{font-size:18px;color:var(--graf)}.hero img{display:none}
+.hero .verse{border-left:2px solid var(--v);color:var(--graf);font-size:16px}.hero .verse small{font:600 10.5px var(--fb);letter-spacing:.2em;color:var(--v)}
+.how b,.six b,.ob strong,.letter .sg b,.track strong,.tally b,.lv strong,.sig strong{font-family:var(--fb);font-weight:600;font-size:16px;color:var(--tinta)}
+.big3 div{font:400 19px/1.4 var(--fb);color:var(--graf)}.big3 div b,.acts4 b,.stats b,.start b{font-weight:300;color:var(--v);background:none;-webkit-background-clip:border-box;background-clip:border-box}
+.tl b,.facts b,.boxv b,.mres b,.quote small,.ob p b{font:600 10.5px var(--fb);letter-spacing:.2em;color:var(--v)}
+.boxv{background:none;color:var(--tinta);border-left:2px solid var(--v);border-radius:0;padding:4px 0 4px 18px;font-size:18px}
+.quote{font:300 26px/1.35 var(--ft);color:var(--tinta);border-left:2px solid var(--v)}
+.six b i{background:none;color:var(--v);border:1px solid var(--v)}
+.qs p{font:400 28px/1.3 var(--ft)}.qs p::before{background:none;color:var(--v);border:1px solid var(--v);font-weight:400}
+.bigline{font:400 24px/1.3 var(--ft);color:var(--tinta)}
+.lv b{background:none!important;color:var(--v);font-weight:300}.lvx .lo,.lvx .hi{color:var(--tinta);font-weight:500}
+.tally .barv i{border-radius:0}.tally .ctr button{border-width:1px}
+.chip{background:none;border:1px solid var(--v);color:var(--v);font-weight:600}
+.concl{border-top:0;border-left:2px solid var(--v);padding:4px 0 4px 16px;font:400 18px var(--fb);color:var(--tinta)}
+.start div{background:none;color:var(--graf);border-top:2px solid var(--v);border-radius:0;padding:10px 0}
+.letter{font-size:18px}.stats b{font-size:38px}
+.track,.opt{border:1px solid var(--linha);border-radius:6px;font-weight:500;color:var(--tinta)}.track[aria-pressed="true"],.opt[aria-pressed="true"]{border-color:var(--v);box-shadow:none;background:#fff}
+.fld input,.fld textarea,.fld select,table.nums input[type=text]{border:1px solid var(--linha);border-radius:6px;font-weight:400}
+.vote{background:none;border:1px solid var(--linha);border-radius:6px;font:400 17px/1.5 var(--fb)}
+table.nums th{font:600 10.5px var(--fb);letter-spacing:.14em;border-bottom:1px solid var(--tinta)}table.nums td.n{font-weight:300}table.nums td.val{font-weight:400}
+.meet{background:#fff}.meet h2{font-size:44px}.meet .ctl{background:rgba(255,255,255,.96)}.drawer .pane{background:#fff}
+.mres{background:#fff;color:var(--tinta);border-top:1px solid var(--tinta);border-radius:0;padding:12px 0}.mres strong{font:300 26px var(--ft)}
+.mlevel label{border-top-color:var(--linha)}ul.chk li{border-top-color:var(--linha)}
+@media (max-width:760px){h1{font-size:32px}.meet h2{font-size:30px}.qs p{font-size:21px}}
 </style>
 </head>
 <body>
