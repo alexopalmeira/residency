@@ -207,6 +207,103 @@ body.embed .stage.here i{background:var(--ec);border-color:var(--ec);box-shadow:
 body.embed .plant circle[fill="#F07A2A"]{fill:var(--ec)}body.embed .plant ellipse[fill="#e9dfcf"]{fill:var(--el)}
 body.embed .meter{background:repeating-linear-gradient(90deg,var(--el) 0 calc(25% - 2px),#fff calc(25% - 2px) 25%)}
 body.embed .code{background:#fff}body.embed .ans summary{color:var(--ec)}
+/* RELATORIO LIMPO (modelo "Mais limpo, a mesma informação", 17/dez/2026): só Revitalização por enquanto. Fundo branco, linhas finas, um destaque, um botão cheio por tela */
+body.report[data-brand="acts-revitalizacao"]{--a:#C2410C;--k:#1F1A17;--b:#4A4340;--g:#756B66;--l:#E7E1D8;--c1:var(--a);--c2:var(--a);--ink:var(--k);--soft:var(--g);--line:var(--l);--ok:var(--k);background:#fff;color:var(--b);font:400 15px/1.6 var(--fb)}
+body.report[data-brand="acts-revitalizacao"] .wrap{max-width:780px;padding:44px 28px 64px}
+body.report[data-brand="acts-revitalizacao"] .rp-hero{background:none;color:var(--k);border-radius:0;padding:0 0 26px;border-bottom:1px solid var(--l);overflow:visible}
+body.report[data-brand="acts-revitalizacao"] .rp-hero:after,body.report[data-brand="acts-revitalizacao"] .rp-top img,body.report[data-brand="acts-revitalizacao"] .ico,body.report[data-brand="acts-revitalizacao"] .num,body.report[data-brand="acts-revitalizacao"] .pt-seg,body.report[data-brand="acts-revitalizacao"] .plant,body.report[data-brand="acts-revitalizacao"] .stage i,body.report[data-brand="acts-revitalizacao"] .stage small,body.report[data-brand="acts-revitalizacao"] .verd .vn,body.report[data-brand="acts-revitalizacao"] .out b{display:none}
+body.report[data-brand="acts-revitalizacao"] .rp-tag{display:flex;align-items:center;gap:12px;font:600 10.5px/1.4 var(--fb);letter-spacing:.2em;color:var(--a)}
+body.report[data-brand="acts-revitalizacao"] .rp-tag:before{content:"";flex:none;width:28px;height:1px;background:var(--a)}
+body.report[data-brand="acts-revitalizacao"] .rp-sub{font-size:13px;color:var(--g);opacity:1;margin-top:4px}
+body.report[data-brand="acts-revitalizacao"] .rp-name{font:300 clamp(30px,5.4vw,42px)/1.12 var(--ft);color:var(--k);margin:14px 0 8px;letter-spacing:-.005em}
+body.report[data-brand="acts-revitalizacao"] .rp-badge{background:none;border:1px solid var(--a);color:var(--a);font:500 12px var(--fb);border-radius:99px;padding:3px 12px;margin-top:4px}
+body.report[data-brand="acts-revitalizacao"] .chips{gap:0;margin-top:2px;font-size:13px;color:var(--g)}body.report[data-brand="acts-revitalizacao"] .chips span{border:0;padding:0;border-radius:0;font-size:13px}body.report[data-brand="acts-revitalizacao"] .chips span+span:before{content:"\00b7";margin:0 7px}
+body.report[data-brand="acts-revitalizacao"] .rp{margin-top:0}
+body.report[data-brand="acts-revitalizacao"] .rp h2{font:300 26px/1.2 var(--ft);color:var(--k);margin:0}
+body.report[data-brand="acts-revitalizacao"] .why{font-size:13px;color:var(--g);margin:6px 0 0}
+body.report[data-brand="acts-revitalizacao"] .lead{font:400 15px/1.6 var(--fb);color:var(--b);margin:22px 0 14px}
+body.report[data-brand="acts-revitalizacao"] .hl,body.report[data-brand="acts-revitalizacao"] .call,body.report[data-brand="acts-revitalizacao"] .call.soft,body.report[data-brand="acts-revitalizacao"] .flag{display:block;background:none;color:var(--k);border:0;border-left:2px solid var(--a);border-radius:0;padding:2px 0 2px 14px;margin:14px 0;font:400 14.5px/1.5 var(--fb)}
+body.report[data-brand="acts-revitalizacao"] .call small{font:600 10.5px var(--fb);letter-spacing:.14em;color:var(--g)}
+body.report[data-brand="acts-revitalizacao"] .resc,body.report[data-brand="acts-revitalizacao"] .jbox,body.report[data-brand="acts-revitalizacao"] .acard,body.report[data-brand="acts-revitalizacao"] .viz,body.report[data-brand="acts-revitalizacao"] .decide,body.report[data-brand="acts-revitalizacao"] .ctab{background:none;border:0;border-radius:0;padding:0;margin:0;color:inherit}
+body.report[data-brand="acts-revitalizacao"] .resc,body.report[data-brand="acts-revitalizacao"] .acard{border-top:1px solid var(--l);margin-top:30px;padding-top:28px}
+body.report[data-brand="acts-revitalizacao"] .resc>small,body.report[data-brand="acts-revitalizacao"] .subh,body.report[data-brand="acts-revitalizacao"] .pt-col h3,body.report[data-brand="acts-revitalizacao"] .told small,body.report[data-brand="acts-revitalizacao"] .mods small,body.report[data-brand="acts-revitalizacao"] .verd small,body.report[data-brand="acts-revitalizacao"] .sgt{display:block;font:600 10.5px/1.4 var(--fb);letter-spacing:.16em;text-transform:uppercase;color:var(--g)}
+body.report[data-brand="acts-revitalizacao"] .resc>small{display:flex;align-items:center;gap:12px;color:var(--a);letter-spacing:.2em}body.report[data-brand="acts-revitalizacao"] .resc>small:before{content:"";width:28px;height:1px;background:var(--a)}
+body.report[data-brand="acts-revitalizacao"] .resc>strong{font:300 26px/1.2 var(--ft);color:var(--k);margin:12px 0 14px}
+body.report[data-brand="acts-revitalizacao"] .told{gap:14px 24px;margin-top:10px}body.report[data-brand="acts-revitalizacao"] .told strong{font-weight:400;color:var(--k);font-size:14.5px}
+body.report[data-brand="acts-revitalizacao"] .mods{grid-template-columns:repeat(5,1fr);gap:0;margin-top:18px;border-top:1px solid var(--l);border-bottom:1px solid var(--l)}
+body.report[data-brand="acts-revitalizacao"] .mods div{background:none;border:0;border-radius:0;padding:12px 12px 12px 14px;border-left:1px solid var(--l)}body.report[data-brand="acts-revitalizacao"] .mods div:first-child{border-left:0;padding-left:0}
+body.report[data-brand="acts-revitalizacao"] .mods small{color:var(--a);letter-spacing:.12em}body.report[data-brand="acts-revitalizacao"] .mods b{font:400 14px/1.35 var(--fb);color:var(--k)}
+body.report[data-brand="acts-revitalizacao"] .resc p{font-size:12.5px;color:var(--g);font-style:italic;margin-top:10px}
+body.report[data-brand="acts-revitalizacao"] .jbox{margin-top:26px}body.report[data-brand="acts-revitalizacao"] .jbox .subh{display:flex;align-items:center;gap:12px;color:var(--a);letter-spacing:.2em;margin:0 0 10px}body.report[data-brand="acts-revitalizacao"] .jbox .subh:before{content:"";width:28px;height:1px;background:var(--a)}
+body.report[data-brand="acts-revitalizacao"] .journey{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 0;overflow:visible;padding:0}
+body.report[data-brand="acts-revitalizacao"] .stage{flex:none;min-width:0;text-align:left;display:flex;align-items:baseline}
+body.report[data-brand="acts-revitalizacao"] .stage:before{content:"\2014";position:static;height:auto;background:none!important;color:var(--l);margin:0 9px;display:inline}body.report[data-brand="acts-revitalizacao"] .stage:first-child:before{display:none}
+body.report[data-brand="acts-revitalizacao"] .stage strong{display:inline;font:400 12.5px var(--fb);color:var(--g);padding:0}
+body.report[data-brand="acts-revitalizacao"] .stage.on strong{color:var(--k)}body.report[data-brand="acts-revitalizacao"] .stage.on strong:after{content:" \2713"}
+body.report[data-brand="acts-revitalizacao"] .stage.here strong{color:var(--a);font-weight:600}
+body.report[data-brand="acts-revitalizacao"] .stage em{background:none;color:var(--a);font:600 12.5px var(--fb);padding:0;margin:0;border-radius:0}body.report[data-brand="acts-revitalizacao"] .stage em:before{content:"\00a0\00b7\00a0"}
+body.report[data-brand="acts-revitalizacao"] .ah{display:block;margin:0}
+body.report[data-brand="acts-revitalizacao"] .acard .pt-bar{display:none}
+body.report[data-brand="acts-revitalizacao"] .pt-leg{gap:8px 40px;margin:18px 0 22px;font-size:12px;color:var(--g)}
+body.report[data-brand="acts-revitalizacao"] .pt-leg>span{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+body.report[data-brand="acts-revitalizacao"] .pt-leg b{font:300 42px/1 var(--ft);color:var(--k)}body.report[data-brand="acts-revitalizacao"] .pt-leg>span:nth-child(3) b{color:var(--a)}
+body.report[data-brand="acts-revitalizacao"] .pt-cols{gap:8px 28px}body.report[data-brand="acts-revitalizacao"] .pt-col{background:none;border:0;border-radius:0;padding:0}
+body.report[data-brand="acts-revitalizacao"] .pt-col h3{margin:0 0 8px}
+body.report[data-brand="acts-revitalizacao"] .pt-col li{display:block;margin:5px 0;font-size:13.5px;line-height:1.45;color:var(--b)}body.report[data-brand="acts-revitalizacao"] .pt-col li.p-ok{color:var(--b)}
+body.report[data-brand="acts-revitalizacao"] .pt-col li.p-partial,body.report[data-brand="acts-revitalizacao"] .pt-col li.p-missing{color:var(--a);font-weight:500}
+body.report[data-brand="acts-revitalizacao"] .n3{gap:8px 28px;margin-top:16px}body.report[data-brand="acts-revitalizacao"] .n3 div{background:none;border:0;border-radius:0;padding:0}
+body.report[data-brand="acts-revitalizacao"] .n3 b{font:400 14px/1.5 var(--fb);color:var(--a);display:inline;margin-right:6px}body.report[data-brand="acts-revitalizacao"] .n3 strong{display:inline;font-weight:500;color:var(--k);margin:0}body.report[data-brand="acts-revitalizacao"] .n3 small{font-size:13.5px;color:var(--b);margin-top:4px}
+body.report[data-brand="acts-revitalizacao"] .actions{align-items:center;gap:10px 20px;margin-top:18px}
+body.report[data-brand="acts-revitalizacao"] .btn{border-radius:99px;background:var(--a);color:#fff;font:500 14.5px var(--fb);padding:11px 24px;border:0}
+body.report[data-brand="acts-revitalizacao"] .btn.big{font-size:14.5px;padding:11px 24px}
+body.report[data-brand="acts-revitalizacao"] .btn.ghost,body.report[data-brand="acts-revitalizacao"] .decide .actions .btn{background:none;border:0;border-radius:0;padding:0;color:var(--a);font:400 14px var(--fb);text-decoration:underline;text-underline-offset:3px}
+body.report[data-brand="acts-revitalizacao"] .btn[disabled]{opacity:.4;text-decoration:none}
+body.report[data-brand="acts-revitalizacao"] .sent{font-weight:500;color:var(--k);font-size:14px}
+body.report[data-brand="acts-revitalizacao"] .codebox{font-size:13px}body.report[data-brand="acts-revitalizacao"] .code{background:none;border:1px solid var(--l);border-radius:4px}
+body.report[data-brand="acts-revitalizacao"] .ans{margin-top:30px;border-top:1px solid var(--l);padding-top:18px}
+body.report[data-brand="acts-revitalizacao"] .ans summary{font:500 14px var(--fb);color:var(--a);text-decoration:underline;text-underline-offset:3px}
+body.report[data-brand="acts-revitalizacao"] .ans .rev{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr);gap:4px 24px;border-top:1px solid var(--l);padding:9px 0;font-size:13.5px}
+body.report[data-brand="acts-revitalizacao"] .ans .rev strong{font-weight:400;color:var(--g)}body.report[data-brand="acts-revitalizacao"] .ans .rev p{margin:0;color:var(--k)}
+body.report[data-brand="acts-revitalizacao"] .foot{margin-top:36px;padding-top:16px;border-top:1px solid var(--l);font-size:10px;letter-spacing:.18em;text-align:left;color:var(--g)}
+body.report[data-brand="acts-revitalizacao"] .sec{display:block;margin:34px 0 14px;padding-top:28px;border-top:1px solid var(--l)}body.report[data-brand="acts-revitalizacao"] .rp>.sec:first-child{border-top:0;margin-top:0}
+body.report[data-brand="acts-revitalizacao"] .verd{display:block;background:none;color:var(--k);border-radius:0;padding:0;margin:4px 0 6px}
+body.report[data-brand="acts-revitalizacao"] .verd small{color:var(--a)}
+body.report[data-brand="acts-revitalizacao"] .verd strong{font:300 40px/1.1 var(--ft);color:var(--k);margin:6px 0 8px}
+body.report[data-brand="acts-revitalizacao"] .verd p{font-size:14.5px;color:var(--b)}body.report[data-brand="acts-revitalizacao"] .verd em{font-style:italic;font-size:12.5px;color:var(--g);opacity:1;margin-top:6px}
+body.report[data-brand="acts-revitalizacao"] .viz{display:block}
+body.report[data-brand="acts-revitalizacao"] .viz .pt-bar{height:3px;gap:0;margin-top:18px}body.report[data-brand="acts-revitalizacao"] .pt-bar .sq{border-radius:0;border:0}
+body.report[data-brand="acts-revitalizacao"] .sq.ok{background:var(--k)}body.report[data-brand="acts-revitalizacao"] .sq.partial{background:#A49B95}body.report[data-brand="acts-revitalizacao"] .sq.missing{background:var(--a)}body.report[data-brand="acts-revitalizacao"] .sq.na{background:var(--l)}
+body.report[data-brand="acts-revitalizacao"] .viz .pt-leg{margin:10px 0 0;gap:4px 22px;font-size:12.5px}body.report[data-brand="acts-revitalizacao"] .viz .pt-leg>span{flex-direction:row;align-items:baseline;gap:5px}body.report[data-brand="acts-revitalizacao"] .viz .pt-leg b{font:500 12.5px var(--fb)}
+body.report[data-brand="acts-revitalizacao"] .ctab .who{font-size:13.5px;color:var(--g);margin:0 0 12px}body.report[data-brand="acts-revitalizacao"] .ctab .who strong{font:500 15px var(--fb);color:var(--k)}
+body.report[data-brand="acts-revitalizacao"] .ltabs{gap:4px 18px;margin-bottom:12px}
+body.report[data-brand="acts-revitalizacao"] .ltabs button{border:0;border-radius:0;padding:0 0 3px;background:none;color:var(--g);font:400 13.5px var(--fb);border-bottom:1px solid transparent}
+body.report[data-brand="acts-revitalizacao"] .ltabs button[aria-pressed=true]{background:none;color:var(--k);font-weight:500;border-bottom-color:var(--a)}
+body.report[data-brand="acts-revitalizacao"] .ctab input,body.report[data-brand="acts-revitalizacao"] .ctab textarea{padding:10px 12px;background:#fff;color:var(--k);border:1px solid var(--l);border-radius:4px;font:400 14.5px/1.5 var(--fb)}
+body.report[data-brand="acts-revitalizacao"] .btn.wa{background:var(--a);color:#fff}
+body.report[data-brand="acts-revitalizacao"] table.t{border:0;border-radius:0;background:none;font-size:13.5px}
+body.report[data-brand="acts-revitalizacao"] table.t th{background:none;color:var(--g);font:600 10.5px var(--fb);letter-spacing:.16em;padding:8px 14px 8px 0;border-bottom:1px solid var(--l)}
+body.report[data-brand="acts-revitalizacao"] table.t td{padding:10px 14px 10px 0;border-top:1px solid var(--l);color:var(--b)}body.report[data-brand="acts-revitalizacao"] table.t tr:nth-child(2) td{border-top:0}
+body.report[data-brand="acts-revitalizacao"] table.t td strong{font-weight:500;color:var(--k)}
+body.report[data-brand="acts-revitalizacao"] table.t td.g{background:none;color:var(--a);font:600 10.5px var(--fb);letter-spacing:.16em;padding-top:18px}
+body.report[data-brand="acts-revitalizacao"] table.t td.s{font-weight:400;color:var(--k)}body.report[data-brand="acts-revitalizacao"] table.t td.a{color:var(--b)}
+body.report[data-brand="acts-revitalizacao"] table.outs .qn{display:inline;background:none;color:var(--a);width:auto;height:auto;font:400 13.5px var(--fb);margin-right:8px}
+body.report[data-brand="acts-revitalizacao"] tr.sg td{background:none}body.report[data-brand="acts-revitalizacao"] .sgt{margin:3px 0 0 16px;color:var(--a);letter-spacing:.12em}
+body.report[data-brand="acts-revitalizacao"] .decide{margin-top:22px}
+body.report[data-brand="acts-revitalizacao"] .out-grid{display:flex;flex-wrap:wrap;gap:8px}
+body.report[data-brand="acts-revitalizacao"] .out{border:1px solid var(--l);border-radius:99px;padding:7px 16px;background:#fff}
+body.report[data-brand="acts-revitalizacao"] .out strong{display:inline;font:400 13.5px var(--fb);color:var(--k)}body.report[data-brand="acts-revitalizacao"] .out small{display:inline;font-size:11.5px;color:var(--g);margin:0 0 0 6px}
+body.report[data-brand="acts-revitalizacao"] .out[aria-pressed="true"]{background:var(--a);border-color:var(--a)}body.report[data-brand="acts-revitalizacao"] .out[aria-pressed="true"] strong,body.report[data-brand="acts-revitalizacao"] .out[aria-pressed="true"] small{color:#fff}
+body.report[data-brand="acts-revitalizacao"] .fld span{font-size:12.5px;color:var(--g)}body.report[data-brand="acts-revitalizacao"] .fld textarea{border:1px solid var(--l);border-radius:4px}
+body.report[data-brand="acts-revitalizacao"] .sign div{border-top:1px solid var(--k)}body.report[data-brand="acts-revitalizacao"] .sign small{font-size:11.5px;color:var(--g)}
+body.report[data-brand="acts-revitalizacao"] .ind{margin:14px 0}body.report[data-brand="acts-revitalizacao"] .ind strong{font-weight:400;color:var(--k);font-size:14px}body.report[data-brand="acts-revitalizacao"] .ind small{font-size:12.5px;color:var(--g)}
+body.report[data-brand="acts-revitalizacao"] .pill{background:none;border:0;padding:0;font:400 13px var(--fb);color:var(--g)}
+body.report[data-brand="acts-revitalizacao"] .meter{height:3px;border-radius:0;background:var(--l);margin:8px 0 6px}body.report[data-brand="acts-revitalizacao"] .meter i{border-radius:0;background:#6B625E}
+body.report[data-brand="acts-revitalizacao"] .qa{background:none;border:0;border-radius:0;padding:0;margin:10px 0;gap:10px}body.report[data-brand="acts-revitalizacao"] .qn{border:0;width:auto;height:auto;font:400 14px var(--fb);color:var(--a)}body.report[data-brand="acts-revitalizacao"] .qa strong{font-weight:400;color:var(--k);font-size:14.5px}
+body.report[data-brand="acts-revitalizacao"] .rq,body.report[data-brand="acts-revitalizacao"] .tile,body.report[data-brand="acts-revitalizacao"] .status,body.report[data-brand="acts-revitalizacao"] .how,body.report[data-brand="acts-revitalizacao"] .dots{background:none;border:0;border-left:2px solid var(--l);border-radius:0}
+body.embed.report[data-brand="acts-revitalizacao"] .wrap{padding:8px 20px 48px}
+body.report[data-brand="acts-revitalizacao"] .acard ul{padding-left:0;list-style:none;margin-top:12px}body.report[data-brand="acts-revitalizacao"] .acard>ul:not(.boxes):not(.tags) li{border-left:2px solid var(--a);padding-left:12px;margin:8px 0;color:var(--k);font-size:14px}body.report[data-brand="acts-revitalizacao"] .acard ul.pt-x,body.report[data-brand="acts-revitalizacao"] .pt-col li{border-left:0!important;padding-left:0!important}body.report[data-brand="acts-revitalizacao"] ul.boxes li{padding-left:26px;margin:8px 0;font-size:14px;color:var(--b)}body.report[data-brand="acts-revitalizacao"] ul.boxes li:before{width:13px;height:13px;top:4px;border:1px solid #A49B95;border-radius:2px}body.report[data-brand="acts-revitalizacao"] ul.ticks li:before{content:"";}body.report[data-brand="acts-revitalizacao"] ul.tags li{border:1px solid var(--l);color:var(--k);font-weight:400;font-size:13px}
+@media (max-width:640px){body.report[data-brand="acts-revitalizacao"] .wrap{padding:28px 20px 48px}body.report[data-brand="acts-revitalizacao"] .mods{grid-template-columns:1fr;border-bottom:0}body.report[data-brand="acts-revitalizacao"] .mods div{display:flex;justify-content:space-between;align-items:baseline;border-left:0;border-bottom:1px solid var(--l);padding:11px 0}body.report[data-brand="acts-revitalizacao"] .ans .rev{grid-template-columns:1fr}body.report[data-brand="acts-revitalizacao"] .stage{min-width:0}body.report[data-brand="acts-revitalizacao"] .actions .btn:not(.ghost){width:100%;text-align:center;justify-content:center}body.report[data-brand="acts-revitalizacao"] .decide .actions .btn{width:auto}}
+@media print{body.report[data-brand="acts-revitalizacao"] .wrap{padding:0;max-width:none}body.report[data-brand="acts-revitalizacao"] .btn,body.report[data-brand="acts-revitalizacao"] .out[aria-pressed="true"]{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </style>
 </head>
 <body>
