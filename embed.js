@@ -13,10 +13,7 @@
 
     connectedCallback() {
       this.style.display = 'block';
-      /* O Wix publica o Custom Element com "width:auto" e informa a largura do editor em
-         --custom-element-width; sem isto a moldura encolhe para 300 px (largura padrão do iframe). */
-      this.style.width = 'var(--custom-element-width, 100%)';
-      this.style.maxWidth = '100%';
+      this.style.width = '100%';
       if (!this._f) {
         var f = document.createElement('iframe');
         f.title = this.getAttribute('title') || 'Assessment';
