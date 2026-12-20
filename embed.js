@@ -13,7 +13,11 @@
 
     connectedCallback() {
       this.style.display = 'block';
-      this.style.width = '100%';
+      /* o Wix deixa a caixa do Custom Element com largura automática; sem isto a moldura
+         encolhe para 300 px no canto esquerdo (20/dez/2026). Usa a largura dada no editor. */
+      this.style.width = 'var(--custom-element-width, 100%)';
+      this.style.maxWidth = '100vw';
+      this.style.boxSizing = 'border-box';
       if (!this._f) {
         var f = document.createElement('iframe');
         f.title = this.getAttribute('title') || 'Assessment';
