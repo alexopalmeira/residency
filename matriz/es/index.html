@@ -98,6 +98,7 @@ table.fx th,table.sum th{border-top:1px solid var(--linha)}table.fx tr:first-chi
 @media (max-width:640px){.ebook{grid-template-columns:1fr}.ebook img{max-width:220px}}
 @media print{.ebook .row{display:none}}
 </style>
+<script data-goatcounter="https://startmovements.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <div class="wrap" id="app"></div>
@@ -155,6 +156,12 @@ function langNav() {
 function bindLang() { document.querySelectorAll('.langs a').forEach(a => a.onclick = e => { e.preventDefault(); save(); location.href = a.dataset.href + '#s=' + view.k + '-' + view.i; }); }
 function go(k, i = 0) { view = { k, i }; try { history.replaceState(null, '', location.pathname + location.search + '#s=' + k + '-' + i); } catch (e) {} render(); window.scrollTo(0, 0); }
 
+// Contagem anônima (GoatCounter, sem cookies): abriu = visita da página; terminou = relatório exibido; e-book = clique no botão.
+const GC_LANG = 'es';
+function gcEv(name, tries = 0) { try { if (window.goatcounter && window.goatcounter.count) { window.goatcounter.count({ path: name, title: name, event: true }); } else if (tries < 5) { setTimeout(() => gcEv(name, tries + 1), 1500); } } catch (e) {} }
+let gcResDone = false;
+document.addEventListener('click', (e) => { if (e.target.closest && e.target.closest('.ebook a.btn')) gcEv('matriz-ebook-' + GC_LANG); });
+
 function render() {
   if (location.hash === '#facilitador') return facil();
   if (location.hash === '#criar-grupo') return grupoCriar();
@@ -164,7 +171,7 @@ function render() {
   if (view.k === 'intro') return intro();
   if (view.k === 'p1') return stepView(D.steps1, view.i, 'p1');
   if (view.k === 'p2') return stepView(D.steps2, view.i, 'p2');
-  if (view.k === 'res') return result();
+  if (view.k === 'res') { if (!gcResDone) { gcResDone = true; gcEv('matriz-terminou-' + GC_LANG); } return result(); }
 }
 
 function intro() {
