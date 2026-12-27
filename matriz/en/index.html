@@ -353,7 +353,7 @@ function result() {
   const patOff = patIds.map(id => opt(A, id)).filter(o2 => o2 && !o2.key);
   const pxIds = ['7a', '7b', '7c', '7d', '8', '9', '10', '12'].filter(id => !(opt(A, id) || {}).skip);
 
-  let h = `${langNav()}<span class="pilot">Pilot version · your result stays on your device</span><div class="kick">Adventist Missional Matrix Diagnostic · report</div><h1>Your result</h1>`;
+  let h = `${langNav()}<span class="pilot">Pilot version · your answers are sent without your name, to help improve the diagnostic</span><div class="kick">Adventist Missional Matrix Diagnostic · report</div><h1>Your result</h1>`;
 
   // Introdução
   h += `<div class="blk"><h2 class="sec">What this report is for</h2>
