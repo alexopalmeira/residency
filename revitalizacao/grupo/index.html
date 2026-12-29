@@ -18,11 +18,11 @@ h1{font-size:38px}h2{font-size:28px;margin-top:1.4em}h3{font-size:20px;font-weig
 .dark{background:var(--deep);color:#fff;border:0}.dark h2,.dark h3{color:#fff}.dark .muted{color:#C9DDD1}
 .muted{color:var(--slate);font-size:14px}
 label{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}
-input[type=text],input[type=email],input[type=number],select{width:100%;padding:11px 12px;border:1px solid #9DAFA5;border-radius:9px;font:inherit;background:#fff;color:var(--ink)}
+input[type=text],input[type=email],input[type=number],select{width:100%;padding:11px 12px;border:1px solid #9DAFA5;border-radius:20px;font:inherit;background:#fff;color:var(--ink)}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
 @media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:30px}}
 .q{margin:18px 0 6px;font-weight:600}
-.opt{display:flex;gap:10px;font-weight:400;font-size:15px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:10px;margin:6px 0;cursor:pointer;background:#fff}
+.opt{display:flex;gap:10px;font-weight:400;font-size:15px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:20px;margin:6px 0;cursor:pointer;background:#fff}
 .opt input{margin-top:4px;accent-color:var(--or)}
 .opt.on{border-color:var(--or);background:#EFF4F0}
 .row{display:flex;gap:10px;flex-wrap:wrap}.row .opt{flex:1;min-width:120px}
@@ -54,7 +54,10 @@ th.n,td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .link{font-family:ui-monospace,monospace;font-size:13px;background:var(--sand);padding:8px 10px;border-radius:8px;word-break:break-all}
 .sep{height:1px;background:var(--line);margin:22px 0}
 .hidden{display:none}
+/* 28/dez/2026: dentro do site, o fundo e o da secao */
+html.emb,html.emb body{background:transparent}
 </style>
+<script>if(window.parent!==window)document.documentElement.classList.add('emb')</script>
 </head>
 <body>
 <div class="wrap" id="app"><p class="muted">…</p></div>

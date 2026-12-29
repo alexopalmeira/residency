@@ -10,6 +10,7 @@
    Lê /_functions/mobblogjson e informa a própria altura ao site (sm-height). */
 *{box-sizing:border-box}html,body{margin:0;background:#FFFFFF;font-family:Figtree,sans-serif;color:#1B1F1D;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
+.t0 .hero{display:none}
 .hero{background:#EFF4F0;color:#1B1F1D;padding:18px 16px;display:flex;flex-direction:column;gap:9px}
 .kick{margin:0;font-size:13px;letter-spacing:.08em;font-weight:600;color:#0B7A4B}
 h1{margin:0;font:400 24px/1.18 Outfit,sans-serif}
@@ -37,12 +38,13 @@ var T={en:{h:'Essays on church, mission and leadership',s:'Long reads, one at a 
 pt:{h:'Ensaios sobre igreja, missão e liderança',s:'Leituras longas, uma de cada vez. Os mais novos primeiro.',all:'Todos',min:'min',w:'Carregando…',none:'Ainda não há ensaios aqui.',err:'Não foi possível carregar os ensaios. Abra o blog em startmovements.com.'},
 es:{h:'Ensayos sobre iglesia, misión y liderazgo',s:'Lecturas largas, una a la vez. Los más nuevos primero.',all:'Todos',min:'min',w:'Cargando…',none:'Aún no hay ensayos aquí.',err:'No se pudieron cargar los ensayos. Abra el blog en startmovements.com.'}}[L];
 var MES={en:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],pt:['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'],es:['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic']}[L];
+if(Q.get('t')==='0')document.documentElement.classList.add('t0');
 document.documentElement.lang=L==='pt'?'pt-BR':L;
 var $=function(i){return document.getElementById(i)};
 $('h').textContent=T.h;$('s').textContent=T.s;$('wait').textContent=T.w;
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function dt(s){var d=new Date(s);if(isNaN(d))return'';return L==='en'?MES[d.getUTCMonth()]+' '+d.getUTCDate()+', '+d.getUTCFullYear():d.getUTCDate()+' '+MES[d.getUTCMonth()]+' '+d.getUTCFullYear()}
-var DATA=null,LAB={},CUR='';
+var PRONTO=false,avisa=function(){},DATA=null,LAB={},CUR='';
 function chips(){var c=$('chips');c.textContent='';
   var all=[{id:'',label:T.all,n:DATA.posts.length}].concat(DATA.cats);
   all.forEach(function(k){var b=el('button','chip'+(k.id===CUR?' on':''),k.label);b.type='button';b.appendChild(el('i','',String(k.n)));b.onclick=function(){CUR=k.id;chips();list();};c.appendChild(b)});}
@@ -54,8 +56,8 @@ function list(){var w=$('list');w.textContent='';var n=0;
     a.appendChild(el('h3','',p.t));if(p.ex)a.appendChild(el('p','ex',p.ex));
     a.appendChild(el('p','meta',dt(p.d)+(p.m?' · '+p.m+' '+T.min:'')));w.appendChild(a)});
   if(!n)w.appendChild(el('p','note',T.none));}
-fetch('https://www.startmovements.com/_functions/mobblogjson?lang='+L).then(function(r){return r.json()}).then(function(d){DATA=d;(d.cats||[]).forEach(function(c){c.label=String(c.label||'').replace(/ de (Igrejas|Iglesias)$/,'');LAB[c.id]=c.label});chips();list();}).catch(function(){$('wait').textContent=T.err});
+fetch('https://www.startmovements.com/_functions/mobblogjson?lang='+L).then(function(r){return r.json()}).then(function(d){DATA=d;(d.cats||[]).forEach(function(c){c.label=String(c.label||'').replace(/ de (Igrejas|Iglesias)$/,'');LAB[c.id]=c.label});chips();list();PRONTO=true;avisa();}).catch(function(){$('wait').textContent=T.err;PRONTO=true;avisa();});
 /* altura para a moldura do site */
-if(window.parent!==window&&window.ResizeObserver){var h0=0;new ResizeObserver(function(){var h=Math.ceil(document.body.getBoundingClientRect().height);if(h&&h!==h0){h0=h;parent.postMessage({type:'sm-height',height:h},'*')}}).observe(document.body);}
+if(window.parent!==window&&window.ResizeObserver){var h0=0;/* so avisa a altura com a lista pronta: antes disso a moldura encolhia e crescia (28/dez/2026) */avisa=function(){if(!PRONTO)return;var h=Math.ceil(document.body.getBoundingClientRect().height);if(h&&h!==h0){h0=h;parent.postMessage({type:'sm-height',height:h},'*')}};new ResizeObserver(avisa).observe(document.body);}
 })();
 </script></body></html>
