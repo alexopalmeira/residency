@@ -1,0 +1,50 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400&family=Figtree:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:transparent;font-family:Figtree,Arial,sans-serif;color:#1B1F1D}
+.w{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:44px;align-items:center}
+.v{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#1B1F1D;cursor:pointer}
+.v img,.v iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.p{position:absolute;left:50%;top:50%;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;background:#0B7A4B;display:flex;align-items:center;justify-content:center}
+.p:after{content:"";border-left:20px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px}
+.k{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#0B7A4B;font-weight:500}
+h3{font-family:Outfit,Arial,sans-serif;font-weight:300;font-size:30px;line-height:1.2;margin:12px 0 10px}
+.d{font-size:15px;color:#55605A}
+.b{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.b a{font-size:15px;font-weight:500;color:#0B7A4B;border:1px solid #0B7A4B;border-radius:999px;padding:9px 18px;text-decoration:none;white-space:nowrap}
+.b a:hover{background:#0B7A4B;color:#fff}
+.n{font-size:14px;color:#55605A;margin-top:18px}
+@media(max-width:700px){.w{grid-template-columns:1fr;gap:22px}h3{font-size:24px}.p{width:56px;height:56px;margin:-28px 0 0 -28px}}
+</style></head><body>
+<div class="w">
+ <div class="v" id="v" role="button" tabindex="0" aria-label="Play"><img id="t" alt=""><span class="p"></span></div>
+ <div>
+  <div class="k" id="k"></div>
+  <h3 id="h"></h3>
+  <div class="d" id="d"></div>
+  <div class="b">
+   <a id="yt" target="_blank" rel="noopener" href="https://www.youtube.com/@alex.palmeira"></a>
+   <a id="sp" target="_blank" rel="noopener" href="https://open.spotify.com/show/6zJyD0vW8MnyRKPYZtk3B5"></a>
+  </div>
+  <p class="n" id="n"></p>
+ </div>
+</div>
+<script>
+var T={en:{k:'Latest episode',yt:'Watch on YouTube ›',sp:'Listen on Spotify ›',n:'All episodes are listed below.',play:'Play',loc:'en-US'},
+pt:{k:'Último episódio',yt:'Assistir no YouTube ›',sp:'Ouvir no Spotify ›',n:'Todos os episódios estão logo abaixo.',play:'Reproduzir',loc:'pt-BR'},
+es:{k:'Último episodio',yt:'Ver en YouTube ›',sp:'Escuchar en Spotify ›',n:'Todos los episodios están más abajo.',play:'Reproducir',loc:'es-419'}};
+var ep={id:'iu_yQs136Ys',title:'R. R. Figuhr e Questions on Doctrine: o déficit de legitimidade',published:'2026-10-02T00:00:00Z'},L='en';
+function $(i){return document.getElementById(i)}
+function draw(){var t=T[L]||T.en;$('k').textContent=t.k;$('yt').textContent=t.yt;$('sp').textContent=t.sp;$('n').textContent=t.n;
+$('v').setAttribute('aria-label',t.play+': '+ep.title);
+if(!$('v').querySelector('iframe')){$('t').src='https://i.ytimg.com/vi/'+ep.id+'/hqdefault.jpg';}
+$('h').textContent=ep.title;
+try{$('d').textContent=new Date(ep.published).toLocaleDateString(t.loc,{day:'numeric',month:'long',year:'numeric',timeZone:'America/New_York'});}catch(e){$('d').textContent='';}
+$('yt').href='https://www.youtube.com/watch?v='+ep.id;}
+function play(){var v=$('v');if(v.querySelector('iframe'))return;v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+ep.id+'?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="'+ep.title.replace(/"/g,'&quot;')+'"></iframe>';}
+$('v').addEventListener('click',play);$('v').addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();play();}});
+window.addEventListener('message',function(e){var m=e.data||{};if(m.lang)L=m.lang;if(m.ep&&m.ep.id)ep=m.ep;draw();});
+draw();
+try{window.parent.postMessage('ready','*');}catch(e){}
+</script></body></html>
