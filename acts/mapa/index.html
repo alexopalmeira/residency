@@ -9,13 +9,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-  :root { --ink:#10303A; --teal:#0C4555; --orange:#E0632A; --amber:#D29001; --cream:#F3EEE4; --chip:#9FC3CC; }
+  :root { --ink:#1B1F1D; --teal:#0B7A4B; --orange:#0B7A4B; --amber:#1B1F1D; --cream:#EFF4F0; --chip:#9FD8B8; }
   * { box-sizing: border-box; }
   html, body { margin: 0; background: var(--cream); color: var(--ink); font-family: Figtree, system-ui, sans-serif; }
   .wrap { max-width: 1100px; margin: 0 auto; padding: 8px 16px 14px; }
   .map { position: relative; }
   svg { display: block; width: 100%; height: auto; overflow: visible; }
-  .land { fill: var(--ink); }
+  .land { fill: #C9DDD1; }
   .pt { cursor: pointer; outline: none; transition: opacity .2s; }
   .pt .halo { fill: var(--orange); opacity: .28; transition: r .15s; }
   .pt .dot { fill: var(--orange); stroke: var(--cream); stroke-width: 1.2; }
@@ -23,24 +23,24 @@
   .pt:hover .halo, .pt:focus .halo, .pt.on .halo { opacity: .5; }
   .dim .pt:not(.sel) { opacity: .18; }
   .lab { font: 500 11px Outfit, sans-serif; letter-spacing: .02em; pointer-events: none; }
-  .lab rect { fill: none; stroke: var(--cream); stroke-width: .8; rx: 2; opacity: .75; }
-  .lab text { fill: var(--cream); text-anchor: middle; dominant-baseline: central; }
+  .lab rect { fill: none; stroke: var(--ink); stroke-width: .8; rx: 2; opacity: .75; }
+  .lab text { fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
   .lab.has { pointer-events: auto; cursor: pointer; }
   .lab.has rect { fill: var(--chip); stroke: none; opacity: 1; }
   .lab.has text { fill: var(--ink); }
   .dim .lab.has:not(.sel) { opacity: .35; }
   .tip { position: absolute; transform: translate(-50%, -100%); margin-top: -12px; background: #fff; color: var(--ink);
     border-radius: 10px; padding: 8px 12px; font-size: 13px; line-height: 1.3; white-space: nowrap; pointer-events: none;
-    box-shadow: 0 6px 18px rgba(16,48,58,.22); opacity: 0; transition: opacity .12s; z-index: 2; }
+    box-shadow: 0 6px 18px rgba(27,31,29,.22); opacity: 0; transition: opacity .12s; z-index: 2; }
   .tip.show { opacity: 1; }
   .tip b { display: block; font: 500 14px Outfit, sans-serif; }
   .tip span { color: var(--teal); }
   .legend { display: flex; flex-wrap: wrap; gap: 6px 28px; margin: 6px 0 22px; font-size: 15px; }
   .legend i { display: inline-block; width: 12px; height: 12px; border-radius: 50%; background: var(--orange); margin-right: 8px;
-    box-shadow: 0 0 0 4px rgba(224,99,42,.25); vertical-align: -1px; }
-  .legend .n i { background: var(--amber); box-shadow: 0 0 0 4px rgba(210,144,1,.25); }
+    box-shadow: 0 0 0 4px rgba(11,122,75,.22); vertical-align: -1px; }
+  .legend .n i { background: var(--amber); box-shadow: 0 0 0 4px rgba(27,31,29,.2); }
   .boxes { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
-  .box { text-align: left; font: inherit; color: inherit; background: transparent; border: 1px solid rgba(16,48,58,.28);
+  .box { text-align: left; font: inherit; color: inherit; background: transparent; border: 1px solid rgba(27,31,29,.28);
     border-radius: 20px; padding: 20px 18px; cursor: pointer; display: flex; flex-direction: column; justify-content: center;
     min-height: 150px; position: relative; transition: background .15s, border-color .15s; }
   .box:hover, .box:focus-visible { border-color: var(--orange); outline: none; }
@@ -48,7 +48,7 @@
   .box .num { font: 300 52px/1 Outfit, sans-serif; color: var(--orange); }
   .box .sig { font: 500 12px Outfit, sans-serif; letter-spacing: .08em; margin-top: 10px; }
   .box .nm { font-size: 14px; line-height: 1.3; margin-top: 2px; min-height: 2.6em; }
-  .box .flag { position: absolute; top: 20px; right: 18px; width: 33px; height: 22px; border-radius: 4px; overflow: hidden; box-shadow: 0 0 0 1px rgba(16,48,58,.18); }
+  .box .flag { position: absolute; top: 20px; right: 18px; width: 33px; height: 22px; border-radius: 4px; overflow: hidden; box-shadow: 0 0 0 1px rgba(27,31,29,.18); }
   .box .flag svg { width: 100%; height: 100%; overflow: hidden; }
   @media (max-width: 760px) {
     .boxes { grid-template-columns: repeat(2, 1fr); gap: 10px; }

@@ -8,7 +8,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Outfit:wght@300;400&display=swap" rel="stylesheet">
 <style>
 /* PADRAO LIMPO (17/dez/2026): fundo branco, linhas finas, Outfit Light nos títulos, Figtree no texto, um destaque só */
-:root{--v:#C2410C;--tinta:#1F1A17;--graf:#4A4340;--ard:#756B66;--linha:#E7E1D8;--ft:Outfit,sans-serif;--fb:Figtree,sans-serif}
+:root{--v:#0B7A4B;--tinta:#1B1F1D;--graf:#3D4441;--ard:#55605A;--linha:#D3DDD7;--ft:Outfit,sans-serif;--fb:Figtree,sans-serif}
 *{box-sizing:border-box}html,body{margin:0}
 body{font:400 16px/1.6 var(--fb);color:var(--graf);background:#fff}
 .wrap{max-width:720px;margin:0 auto;padding:40px 24px 64px}
@@ -81,7 +81,7 @@ table.steps th{width:36px;font:300 22px var(--ft);color:var(--v);letter-spacing:
 .acc{color:var(--v);font-weight:600}
 .bars{display:grid;gap:8px;margin-top:6px}
 .br{display:grid;grid-template-columns:200px 1fr 32px;gap:12px;align-items:center;font-size:14px}
-.br .bt{height:10px;background:#F2EEE8;position:relative}.br .bt i{position:absolute;left:0;top:0;bottom:0;background:#B9AFA6}
+.br .bt{height:10px;background:#EFF4F0;position:relative}.br .bt i{position:absolute;left:0;top:0;bottom:0;background:#B9AFA6}
 .br.hi .bt i{background:var(--v)}.br.hi .bl{color:var(--tinta);font-weight:600}.br .bn{text-align:right;color:var(--tinta)}
 @media(max-width:560px){.br{grid-template-columns:130px 1fr 24px;font-size:13px}}
 .dots{display:inline-flex;gap:4px;flex-wrap:nowrap}.dots i{width:10px;height:10px;border-radius:50%;border:1px solid #B9AFA6}.dots i.on{background:var(--v);border-color:var(--v)}
@@ -309,7 +309,7 @@ const OMIT = { moralismo: 'cristo', quietismo: 'missao', diluicao: 'igreja', cle
 
 function matrixSVG(o, off, usurp, omit, lbl) {
   const pos = { cristo: [30, 40], missao: [430, 40], igreja: [430, 300], ministerio: [30, 300] };
-  const W = 180, H = 96, ac = '#C2410C', ink = '#1F1A17', gr = '#756B66', ln = '#CFC6BB';
+  const W = 180, H = 96, ac = '#0B7A4B', ink = '#1B1F1D', gr = '#55605A', ln = '#BECBC4';
   let s = `<svg viewBox="0 0 640 440" role="img" aria-label="Matriz Missional: as quatro dimensões e as quatro passagens" style="width:100%;height:auto;display:block">`;
   s += `<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="${gr}"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="${ac}"/></marker></defs>`;
   const fr = f => off.has(f);
