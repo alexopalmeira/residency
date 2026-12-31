@@ -7,9 +7,9 @@
   if (!window.customElements || customElements.get('sm-livros')) return;
   var R = 'https://alexopalmeira.github.io/residency/livros/', A = 'https://www.amazon.com/dp/';
   var T = {
-    en: { r: 'Books and workbooks', h: 'Everything in print, in one place.', p: 'Each book opens on Amazon, in the edition of your language when there is one.', bt: ['Buy on Amazon', 'On Amazon, in English'], todos: 'See all the books', pg: '/books', por: 'Alex Palmeira' },
-    pt: { r: 'Livros e workbooks', h: 'Tudo o que está publicado, num lugar só.', p: 'Cada livro abre na Amazon, na edição da sua língua quando ela existe.', bt: ['Comprar na Amazon', 'Na Amazon, em inglês'], todos: 'Ver todos os livros', pg: '/pt/books', por: 'Alex Palmeira' },
-    es: { r: 'Libros y workbooks', h: 'Todo lo publicado, en un solo lugar.', p: 'Cada libro se abre en Amazon, en la edición de su idioma cuando existe.', bt: ['Comprar en Amazon', 'En Amazon, en inglés'], todos: 'Ver todos los libros', pg: '/es/books', por: 'Alex Palmeira' }
+    en: { fh: 'A shelf for those who plant, revitalize and lead churches.', fp: 'Five books and workbooks, written to be read, filled in and put into practice.', fb: 'See the books', fa: 'The five books and workbooks together', r: 'Books and workbooks', h: 'Everything in print, in one place.', p: 'Each book opens on Amazon, in the edition of your language when there is one.', bt: ['Buy on Amazon', 'On Amazon, in English'], todos: 'See all the books', pg: '/books', por: 'Alex Palmeira' },
+    pt: { fh: 'Uma estante para quem planta, revitaliza e lidera igrejas.', fp: 'Cinco livros e workbooks, feitos para ler, escrever e pôr em prática.', fb: 'Ver os livros', fa: 'Os cinco livros e workbooks juntos', r: 'Livros e workbooks', h: 'Tudo o que está publicado, num lugar só.', p: 'Cada livro abre na Amazon, na edição da sua língua quando ela existe.', bt: ['Comprar na Amazon', 'Na Amazon, em inglês'], todos: 'Ver todos os livros', pg: '/pt/books', por: 'Alex Palmeira' },
+    es: { fh: 'Un estante para quienes plantan, revitalizan y lideran iglesias.', fp: 'Cinco libros y workbooks, hechos para leer, escribir y poner en práctica.', fb: 'Ver los libros', fa: 'Los cinco libros y workbooks juntos', r: 'Libros y workbooks', h: 'Todo lo publicado, en un solo lugar.', p: 'Cada libro se abre en Amazon, en la edición de su idioma cuando existe.', bt: ['Comprar en Amazon', 'En Amazon, en inglés'], todos: 'Ver todos los libros', pg: '/es/books', por: 'Alex Palmeira' }
   };
   var B = [
     { k: 'ordem', en: { g: 'The Order · Book 1', t: 'The Pedagogy of Order', s: 'How church government forms the people who decide.', a: 'B0HXDSVYWX', b: 0, n: 'Paperback and hardcover' },
@@ -39,8 +39,8 @@
     '.r{font:500 16px/1.4 ' + O + ';letter-spacing:.08em;text-transform:uppercase;color:' + G + '}h2{font:300 46px/1.2 ' + O + ';margin-top:10px;text-wrap:balance}.p{font-size:20px;margin-top:16px;max-width:640px}' +
     'a{color:' + G + ';font-weight:500;text-underline-offset:4px}a.c{display:inline-flex;align-items:center;justify-content:center;height:58px;min-width:260px;padding:0 28px;border-radius:29px;background:' + G + ';color:#fff;text-decoration:none;white-space:nowrap}a:focus-visible{outline:3px solid ' + G + ';outline-offset:4px;border-radius:6px}a.c:focus-visible{border-radius:29px}a:hover{color:#0F3D2E}a.c:hover{background:#0F3D2E;color:#fff}' +
     '.l{margin-top:48px;border-top:1px solid #C3CFC8}.i{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:center;padding:40px 0;border-bottom:1px solid #C3CFC8;min-height:336px}.i h3{font:300 36px/1.2 ' + O + ';margin-top:8px}.i .s{margin-top:12px;max-width:520px}.i .c{margin-top:24px}.n{font-size:16px;color:#55605A;margin-top:14px}' +
-    '.f{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;margin-top:40px;align-items:end}.f a{display:block;text-decoration:none;color:#1B1F1D}.f span{display:block;font:400 16px/1.3 ' + O + ';margin-top:12px;min-height:42px}.f a:hover span{color:' + G + '}.m{margin-top:32px}' +
-    '@container (max-width:760px){h2{font-size:24px}.p{font-size:16px}.i{grid-template-columns:1fr;gap:20px;min-height:0}.i img{max-width:240px}.i h3{font-size:18px}.f{grid-template-columns:repeat(2,1fr)}}';
+    '.g{display:grid;grid-template-columns:620px 1fr;gap:40px;align-items:center;min-height:361px}.g h2{font-size:36px;margin-top:10px}.g .p{font-size:18px}.g .c{margin-top:28px}.g img{transition:transform .5s ease}.g a:hover img{transform:translateY(-6px)}' +
+    '@container (max-width:760px){h2{font-size:24px}.p{font-size:16px}.i{grid-template-columns:1fr;gap:20px;min-height:0}.i img{max-width:240px}.i h3{font-size:18px}.g{grid-template-columns:1fr;gap:24px}.g h2{font-size:24px}}';
   class Livros extends HTMLElement {
     connectedCallback() {
       if (this._r) return;
@@ -50,7 +50,7 @@
       var img = function (x, w) { return '<img src="' + b + x.k + '-' + k + '.webp" alt="' + x[k].t + '" width="1100" height="930" loading="lazy">'; };
       var h = '<style>' + CSS + '</style>';
       if (md === 'pagina') h += '<p class="r">' + t.r + '</p><h2>' + t.h + '</h2><p class="p">' + t.p + '</p><div class="l">' + B.map(function (x) { var d = x[k]; return '<div class="i">' + img(x) + '<div><p class="r">' + d.g + '</p><h3>' + d.t + '</h3><p class="s">' + d.s + '</p><a class="c" href="' + A + d.a + '" target="_blank" rel="noopener">' + t.bt[d.b] + '</a><p class="n">' + d.n + '</p></div></div>'; }).join('') + '</div>';
-      else h += '<p class="r">' + t.r + '</p><h2>' + t.h + '</h2><div class="f">' + B.map(function (x) { return '<a href="' + pg + '">' + img(x) + '<span>' + x[k].t + '</span></a>'; }).join('') + '</div><p class="m"><a href="' + pg + '">' + t.todos + '</a></p>';
+      else h += '<div class="g"><a href="' + pg + '" tabindex="-1" aria-hidden="true"><img src="' + b + 'grupo-b-' + k + '.webp" alt="' + t.fa + '" width="1612" height="857"></a><div><p class="r">' + t.r + '</p><h2>' + t.fh + '</h2><p class="p">' + t.fp + '</p><a class="c" href="' + pg + '">' + t.fb + '</a></div></div>';
       this._r = this.attachShadow({ mode: 'open' }); this._r.innerHTML = h;
     }
   }
