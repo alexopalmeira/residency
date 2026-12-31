@@ -38,7 +38,9 @@
   };
   var O = '"SM Outfit",Outfit,sans-serif', F = '"SM Figtree",Figtree,sans-serif';
   var CAD = '<svg width="14" height="16" viewBox="0 0 14 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1.5" y="7" width="11" height="8" rx="2"/><path d="M4 7V4.5a3 3 0 0 1 6 0V7"/></svg>';
-  var CSS = '@font-face{font-family:"SM Outfit";src:url(https://fonts.gstatic.com/s/outfit/v11/QGYvz_MVcBeNP4NJtEtq.woff2) format("woff2");font-weight:100 900}@font-face{font-family:"SM Figtree";src:url(https://fonts.gstatic.com/s/figtree/v5/_Xms-HUzqDCFdgfMm4S9DQ.woff2) format("woff2");font-weight:300 900}' +
+  /* @font-face dentro do shadow root não vale: as fontes vão para o <head> da página (no celular o Wix não as carrega sozinho). */
+  var FONTES = '@font-face{font-family:"SM Outfit";src:url(https://fonts.gstatic.com/s/outfit/v11/QGYvz_MVcBeNP4NJtEtq.woff2) format("woff2");font-weight:100 900;font-display:swap}@font-face{font-family:"SM Figtree";src:url(https://fonts.gstatic.com/s/figtree/v5/_Xms-HUzqDCFdgfMm4S9DQ.woff2) format("woff2");font-weight:300 900;font-display:swap}';
+  var CSS = '' +
     '*{box-sizing:border-box;margin:0;padding:0}:host{display:flex;flex-direction:column;min-height:100%;container-type:inline-size;color:#1B1F1D;font:400 18px/1.55 ' + F + ';text-align:left}' +
     '.r,.n{font:500 16px/1.2 ' + F + ';letter-spacing:.09em;color:' + G + ';text-transform:uppercase}h1{font:300 64px/1.08 ' + O + ';margin:16px 0 18px;max-width:820px}.i{font-size:20px;max-width:680px}' +
     '.es{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center;min-height:104px;margin-top:20px;font-size:18px}.es b{font-weight:500;color:' + G + '}' +
@@ -65,6 +67,7 @@
     connectedCallback() {
       if (this._r) return;
       this.style.width = 'var(--custom-element-width, 100%)'; this.style.maxWidth = '100%';
+      if (!document.getElementById('sm-fontes')) { var st = document.createElement('style'); st.id = 'sm-fontes'; st.textContent = FONTES; document.head.appendChild(st); }
       this._r = this.attachShadow({ mode: 'open' }); this._draw();
     }
     attributeChangedCallback(n) { if (n !== 'lang') this._t = null; if (this._r) this._draw(); }
