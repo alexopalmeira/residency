@@ -29,11 +29,11 @@
   }
   var O = '"SM Outfit",Outfit,sans-serif', G = '#0B7A4B';
   var CSS = ':host{display:block;color:#1B1F1D;font:400 18px/1.5 "SM Figtree",Figtree,sans-serif}*{box-sizing:border-box;margin:0;padding:0}img{display:block;width:100%;height:auto}' +
-    '.w{display:grid;grid-template-columns:1fr 470px;gap:40px;align-items:center}.r{font:500 16px/1.4 ' + O + ';letter-spacing:.08em;text-transform:uppercase;color:' + G + '}h2{font:300 46px/1.2 ' + O + ';margin-top:10px;text-wrap:balance}.t{font-size:20px;margin-top:20px}' +
+    '.w{display:grid;grid-template-columns:1fr 470px;gap:40px;align-items:center;min-height:426px}.r{font:500 16px/1.4 ' + O + ';letter-spacing:.08em;text-transform:uppercase;color:' + G + '}h2{font:300 46px/1.2 ' + O + ';margin-top:10px;text-wrap:balance}.t{font-size:20px;margin-top:20px}' +
     '.e{display:grid;grid-template-columns:300px 1fr 1fr;gap:40px;align-items:center;margin-top:56px;padding-top:40px;border-top:1px solid #C3CFC8}.e h3{font:400 24px/1.3 ' + O + '}.e p{margin-top:8px}' +
     '.b{display:flex;align-items:center;gap:28px;margin-top:28px}a{color:' + G + ';font-weight:500;text-underline-offset:4px}a.c{display:inline-flex;align-items:center;justify-content:center;height:58px;min-width:260px;padding:0 28px;border-radius:29px;background:' + G + ';color:#fff;text-decoration:none;white-space:nowrap}a:focus-visible{outline:3px solid ' + G + ';outline-offset:4px;border-radius:6px}a.c:focus-visible{border-radius:29px}a:hover{color:#0F3D2E}a.c:hover{background:#0F3D2E;color:#fff}' +
     '.n{font-size:16px;color:#55605A;margin-top:24px}.s{display:inline-block;font:500 16px/1 ' + O + ';letter-spacing:.06em;text-transform:uppercase;color:' + G + ';border:1px solid ' + G + ';border-radius:99px;padding:12px 22px;margin-top:28px}' +
-    '@media(max-width:760px){.w,.e{grid-template-columns:1fr;gap:24px}h2{font-size:24px}.t{font-size:16px}.e h3{font-size:18px}.b{flex-direction:column;align-items:flex-start}}';
+    '@media(max-width:760px){.w{min-height:0}.w,.e{grid-template-columns:1fr;gap:24px}h2{font-size:24px}.t{font-size:16px}.e h3{font-size:18px}.b{flex-direction:column;align-items:flex-start}}';
   class Workbooks extends HTMLElement {
     connectedCallback() {
       if (this._r) return;
