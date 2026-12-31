@@ -35,12 +35,12 @@
     document.head.appendChild(f);
   }
   var O = '"SM Outfit",Outfit,sans-serif', G = '#0B7A4B';
-  var CSS = ':host{display:block;color:#1B1F1D;font:400 18px/1.5 "SM Figtree",Figtree,sans-serif}*{box-sizing:border-box;margin:0;padding:0}img{display:block;width:100%;height:auto}' +
+  var CSS = ':host{display:block;container-type:inline-size;color:#1B1F1D;font:400 18px/1.5 "SM Figtree",Figtree,sans-serif}*{box-sizing:border-box;margin:0;padding:0}img{display:block;width:100%;height:auto}' +
     '.r{font:500 16px/1.4 ' + O + ';letter-spacing:.08em;text-transform:uppercase;color:' + G + '}h2{font:300 46px/1.2 ' + O + ';margin-top:10px;text-wrap:balance}.p{font-size:20px;margin-top:16px;max-width:640px}' +
     'a{color:' + G + ';font-weight:500;text-underline-offset:4px}a.c{display:inline-flex;align-items:center;justify-content:center;height:58px;min-width:260px;padding:0 28px;border-radius:29px;background:' + G + ';color:#fff;text-decoration:none;white-space:nowrap}a:focus-visible{outline:3px solid ' + G + ';outline-offset:4px;border-radius:6px}a.c:focus-visible{border-radius:29px}a:hover{color:#0F3D2E}a.c:hover{background:#0F3D2E;color:#fff}' +
     '.l{margin-top:48px;border-top:1px solid #C3CFC8}.i{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:center;padding:40px 0;border-bottom:1px solid #C3CFC8;min-height:336px}.i h3{font:300 36px/1.2 ' + O + ';margin-top:8px}.i .s{margin-top:12px;max-width:520px}.i .c{margin-top:24px}.n{font-size:16px;color:#55605A;margin-top:14px}' +
     '.f{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;margin-top:40px;align-items:end}.f a{display:block;text-decoration:none;color:#1B1F1D}.f span{display:block;font:400 16px/1.3 ' + O + ';margin-top:12px;min-height:42px}.f a:hover span{color:' + G + '}.m{margin-top:32px}' +
-    '@media(max-width:760px){h2{font-size:24px}.p{font-size:16px}.i{grid-template-columns:1fr;gap:20px;min-height:0}.i img{max-width:240px}.i h3{font-size:18px}.f{grid-template-columns:repeat(2,1fr)}}';
+    '@container (max-width:760px){h2{font-size:24px}.p{font-size:16px}.i{grid-template-columns:1fr;gap:20px;min-height:0}.i img{max-width:240px}.i h3{font-size:18px}.f{grid-template-columns:repeat(2,1fr)}}';
   class Livros extends HTMLElement {
     connectedCallback() {
       if (this._r) return;
